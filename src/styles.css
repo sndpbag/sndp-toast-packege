@@ -1,0 +1,112 @@
+/* Fade Animation */
+@keyframes sndp-fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes sndp-fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.sndp-fade {
+  animation: sndp-fadeIn 0.3s ease-out;
+}
+
+.sndp-fade.sndp-exit {
+  animation: sndp-fadeOut 0.3s ease-out;
+}
+
+/* Slide Animation */
+@keyframes sndp-slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes sndp-slideOut {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+.sndp-slide {
+  animation: sndp-slideIn 0.3s ease-out;
+}
+
+.sndp-slide.sndp-exit {
+  animation: sndp-slideOut 0.3s ease-out;
+}
+
+/* Bounce Animation */
+@keyframes sndp-bounceIn {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes sndp-bounceOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+.sndp-bounce {
+  animation: sndp-bounceIn 0.5s ease-out;
+}
+
+.sndp-bounce.sndp-exit {
+  animation: sndp-bounceOut 0.3s ease-out;
+}
+
+/* Spin Animation for Loading */
+@keyframes sndp-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .sndp-toast {
+    min-width: 280px !important;
+    max-width: calc(100vw - 2rem) !important;
+  }
+}
